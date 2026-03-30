@@ -1,0 +1,21 @@
+{
+  "name": "expense-tracker-app",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "NODE_ENV=development nodemon server/index.js",
+    "seed:mock": "node server/seed/applyMockData.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^8.5.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.2",
+    "express": "^4.19.2",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
